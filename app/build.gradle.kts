@@ -63,6 +63,9 @@ dependencies {
     implementation(libs.ktor.client.okhttp)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.androidx.datastore.preferences)
+    implementation(libs.moshi.kotlin)
+    implementation(libs.converter.moshi)
 
 
     testImplementation(libs.junit)
